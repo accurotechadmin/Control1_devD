@@ -30,3 +30,5 @@ The operating environment grows one validated capability at a time. Once a capab
 The provided [firmware images](firmware/ble-switch/releases/README.md) are one compiled baseline expressed as merged and app-only images for different flash layouts. The build and portable tests are verified; this is an engineering platform, not a certification of every feature or Tab5 variant. In particular, concurrent four-link radio operation, current measurement, storage and full recovery require target-specific validation.
 
 No network service, companion app or particular desktop architecture is required for the core platform. No credentials or pairing data are included.
+
+For cross-repository orientation, use the [local ecosystem grid seed](grid/README.md). It complements local project authority and boot instructions; it is not an execution grant.

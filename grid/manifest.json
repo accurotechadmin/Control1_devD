@@ -1,0 +1,75 @@
+{
+  "schema": "control.grid-seed/1",
+  "artifact_id": "CTL-ART-GRID-001",
+  "title": "Control1_devD local context seed",
+  "node_id": "repo-control1-devd",
+  "repository": "accurotechadmin/Control1_devD",
+  "scope": "public-local-only",
+  "baseline_revision": "b195b17a896903faf7c480af2e357c488a461042",
+  "review_date": "2027-01-01",
+  "state": "seed",
+  "summary": "Control Tab5 development platform; use local authority, status and evidence for this variant.",
+  "documents": [
+    {
+      "role": "overview",
+      "path": "README.md",
+      "state": "reported"
+    },
+    {
+      "role": "handoff",
+      "path": "MASTER_BOOT_PROMPT.md",
+      "state": "reported"
+    },
+    {
+      "role": "status",
+      "path": "STATUS.md",
+      "state": "reported"
+    },
+    {
+      "role": "architecture",
+      "path": "docs/ARCHITECTURE.md",
+      "state": "reported"
+    },
+    {
+      "role": "implementation",
+      "path": "INVENTORY.md",
+      "state": "reported"
+    },
+    {
+      "role": "operations",
+      "path": "docs/BUILD.md",
+      "state": "reported"
+    },
+    {
+      "role": "contracts",
+      "path": "inventory/SCHEMA.md",
+      "state": "reported"
+    },
+    {
+      "role": "governance",
+      "path": "docs/KNOWLEDGE.md",
+      "state": "reported"
+    },
+    {
+      "role": "implementation",
+      "path": "inventory/INDEX.md",
+      "state": "reported"
+    },
+    {
+      "role": "handoff",
+      "path": "AGENTS.md",
+      "state": "reported"
+    },
+    {
+      "role": "overview",
+      "path": "INDEX.md",
+      "state": "reported"
+    }
+  ],
+  "neighbors": [],
+  "unindexed_roles": [
+    "evidence",
+    "history"
+  ],
+  "context": "External context supplied separately by an authorized operator; no private topology published."
+}
